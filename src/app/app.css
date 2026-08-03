@@ -1,0 +1,52 @@
+
+
+.ubic{
+    display: flex;
+    height: 50px;
+}
+
+input{
+    width: 96.5%;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+button {
+    position-area: right;
+    width: 50px;
+    border-radius: 5px;
+    background-image: linear-gradient(45deg,purple, pink);
+    cursor: pointer;
+}
+
+svg{
+    color: white;
+}
+
+@media (min-width: 900px){
+.gif_column{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 900px){
+.gif_column{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+}
+
+@media (max-width: 600px){
+.gif_column{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 10px;
+}
+}
+
+section{
+    margin-top: 30px;
+}

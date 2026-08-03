@@ -1,0 +1,17 @@
+
+<div class="ubic">
+  <input [(ngModel)]="query" type="search" [placeholder]="placeholderactual" (keyup.enter)="buscarGifs()">
+  <div class="busqueda">
+    <button (click)="buscarGifs()">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 40 40" width="40" height="40" fill="currentColor">
+    <path d="M 11.5483 20.4091 L 4.24728 28.2009 C 3.68084 28.8054 2.7316 28.8363 2.12708 28.2699 C 1.52256 27.7034 1.49169 26.7542 2.05812 26.1497 L 9.406 18.3078 C 7.95982 16.4371 7.09788 14.079 7.09788 11.5182 C 7.09788 5.44914 11.9393 0.518182 17.9253 0.518182 C 23.9113 0.518182 28.7527 5.44914 28.7527 11.5182 C 28.7527 17.5872 23.9113 22.5182 17.9253 22.5182 C 15.5399 22.5182 13.3362 21.7351 11.5483 20.4091 Z M 17.9253 19.5182 C 22.242 19.5182 25.7527 15.9426 25.7527 11.5182 C 25.7527 7.09381 22.242 3.51818 17.9253 3.51818 C 13.6085 3.51818 10.0979 7.09381 10.0979 11.5182 C 10.0979 15.9426 13.6085 19.5182 17.9253 19.5182 Z"/>
+  </svg>
+  </button>
+  </div>
+</div>
+<section></section>
+<div class="gif_column">
+  <img  *ngFor="let gif of gifs" [src]="gif.images.original.url" alt="GIF" width="100%">
+</div>
+  
+<router-outlet />
